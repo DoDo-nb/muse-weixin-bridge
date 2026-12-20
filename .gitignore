@@ -1,0 +1,11 @@
+credentials.json
+login-state.json
+status-token.txt
+inbox.jsonl
+history.md
+stats.json
+seen-ids.json
+sync-buf.txt
+processed.txt
+incoming/
+__pycache__/
